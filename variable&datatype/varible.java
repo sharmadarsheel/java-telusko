@@ -10,11 +10,15 @@ public class varible {
         byte r = 3;
         double d = 4.54534;
         long l = 98;
-
+System.out.println(l);
+System.out.println(d);
+System.out.println(r);
+System.out.println(num4);
         char c = 'k';
-
+        System.out.println(c);
+System.out.println();
         boolean b = true;
 
-
+System.out.println(b);
     }
 }
