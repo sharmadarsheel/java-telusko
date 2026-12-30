@@ -6,11 +6,11 @@ class Human{
 	//private String name="Navin";
 	private String name;
 	
-	public int getAge()
+	public int getAge()  // getter
 	{
 		return age;
 	}
-	public void SetAge(int a)
+	public void SetAge(int a) // setter
 	{
 		age=a;
 	}
