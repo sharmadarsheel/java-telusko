@@ -4,6 +4,7 @@
  * original reference automatically update nahi hota. Reassignment allowed.
  * StringBuilder mutable sequence hai. append changes the same builder.
  * final reference cannot reassign, but a mutable object's state may change.
+ * Strng ek cass hia isliye woh capital S se start hoti hai 
  */
 public class MutableVsImmutable {
     public static void main(String[] args) {
